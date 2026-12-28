@@ -1,0 +1,10 @@
+# Dependencies (ignores root, client, and server)
+node_modules/
+
+# Environment files (ignores root, client, and server)
+.env
+.env.*
+
+# Build outputs
+dist/
+build/
